@@ -9,10 +9,12 @@ https://www.arduino.cc/en/software
 (툴>보드>ESP32>해당 ESP32종류 확인 후 설정)
 
 4.실습 코드 입력후 업로드
-[캡처 PNGds](https://user-images.githubusercontent.com/127476731/224250150-c8369058-7dd8-46db-a517-3809cc3ae184.PNG)
+![224250150-c8369058-7dd8-46db-a517-3809cc3ae184](https://user-images.githubusercontent.com/127476731/231951722-06872373-43d2-43ba-9278-15cefb33dbea.png)
 
-LED 점등 실습 완료 영상
-https://user-images.githubusercontent.com/127476731/224250077-f0d76987-ec5c-4407-a260-f7e7ebbf2800.mp4
+-LED 점등 실습 완료 영상
+https://user-images.githubusercontent.com/127476731/231951750-2de6590e-09ec-4018-ac24-78c9700aeaca.mp4
+
+
 
 
 
