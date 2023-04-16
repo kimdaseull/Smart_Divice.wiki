@@ -74,6 +74,43 @@ Serial.println(dht.readTemperature());
 
 https://user-images.githubusercontent.com/127476731/232194018-ebf2fb1e-4b20-4a2c-b09d-66009667177c.mp4
 
-## (실습 2)LCD
+## (실습 2)LCD "hello, word!" 출력
+### 1. 아래의 라이브러리 설치
+라이브러리-> LiquidCrystal 검색-> 설치
+
+![image](https://user-images.githubusercontent.com/127476731/232264397-754a92c1-6ea8-4e49-a551-73c5f1e55b49.png)
+
+### 2. 아래 사진과 같이 연결
+
+ ![KakaoTalk_20230416_121758363](https://user-images.githubusercontent.com/127476731/232264497-17166e4f-2b64-403e-be96-e71a04c5800f.jpg)
+
+### 3. 아래 실습 코드 입력 후 업로드
+#include <LiquidCrystal_I2C.h>
+int lcdColumns=16;
+int lcdRows=2;
+LiquidCrystal_I2C lcd (0X27,lcdColumns,lcdRows);
+
+void setup(){
+lcd.init();
+lcd.backlight();
+}
+
+void loop(){
+lcd.setCursor(0,0);
+lcd.print("hellow,world!");
+delay(1000);
+lcd.clear();
+lcd.setCursor(0,1);
+lcd.print("hellow,world!");
+delay(1000);
+lcd.clear();
+}
+
+![실습4-2](https://user-images.githubusercontent.com/127476731/232264627-3370ac87-3c0c-48b7-bb45-ab1590b4a1d2.png)
+
+### LCD "hello, word!" 출력 실습 완료 영상
+
+![실습4-6](https://user-images.githubusercontent.com/127476731/232264696-51f74700-cb23-4148-91c3-b7f71fd9bd9d.jpg)
+
 
 
