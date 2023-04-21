@@ -14,3 +14,4 @@ Node-RED: 노드(node)를 기본으로 하고 각 노드를 선으로 연결해�
 - 필요한 노드를 직접 제작할 수 있다
 
 ## NodeJs 설치 (아래 링크)
+https://nodejs.org/ko
